@@ -1,6 +1,6 @@
 # Hi, I'm Satvik 👋
 
-CS undergrad at NIT Surat, interested in full-stack development and applied AI. I also practice competitive programming and help organize events as an Executive at ACM NIT Surat Chapter.
+CS undergrad at NIT Surat, interested in full-stack development and applied AI. I also practice competitive programming.
 
 ## Featured Projects
 
